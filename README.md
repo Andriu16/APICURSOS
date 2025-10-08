@@ -195,6 +195,3 @@ Content-Type: application/json
 }
 ```
 
-## 🎉 ¡Listo para usar!
-
-Una vez iniciado el servidor, puedes usar Postman para hacer pruebas de todos los endpoints. La API está lista para recibir requests y devolver datos estructurados de las plataformas educativas.
